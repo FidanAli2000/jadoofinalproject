@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@import "@fontsource/volkhov/700.css";
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/poppins/500.css";
+@import "@fontsource/poppins/600.css";
+@import "@fontsource/poppins/700.css";
+@import "@fontsource/open-sans/400.css";
+@import "@fontsource/open-sans/600.css";
+@import "@fontsource/montserrat/400.css";
+@import "@fontsource/google-sans/500.css";
+
+@theme {
+  --font-volkhov: "Volkhov", Georgia, serif;
+  --font-poppins: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-open-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-montserrat: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-google-sans: "Google Sans", "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-poppins);
+
+  --color-navy: #181e4b;
+  --color-heading: #14183e;
+  --color-ink: #212832;
+  --color-body: #5e6282;
+  --color-muted: #84829a;
+  --color-gray-text: #686d77;
+  --color-black-soft: #080809;
+  --color-coral: #df6951;
+  --color-coral-light: #ff7152;
+  --color-yellow: #f1a501;
+  --color-yellow-2: #f0bb1f;
+  --color-orange: #f15a2b;
+  --color-teal: #006380;
+  --color-violet: #6246e5;
+  --color-lavender: #8a79df;
+  --color-peach: #fff1da;
+  --color-line: #e5e5e5;
+  --color-surface: #f5f5f5;
+  --color-quote: #4e4e73;
+  --color-input: #39425d;
+  --color-border-soft: #f7f7f7;
+}
+
+@utility shadow-card {
+  box-shadow:
+    0 100px 80px 0 #00000005,
+    0 64.815px 46.852px 0 #00000005,
+    0 38.519px 25.481px 0 #00000003,
+    0 20px 13px 0 #00000003,
+    0 8.148px 6.519px 0 #00000003,
+    0 1.852px 3.148px 0 #00000000;
+}
+
+@utility shadow-card-strong {
+  box-shadow:
+    0 100px 80px 0 rgb(0 0 0 / 0.04),
+    0 40px 46px 0 rgb(0 0 0 / 0.03),
+    0 20px 25px 0 rgb(0 0 0 / 0.025),
+    0 8px 10px 0 rgb(0 0 0 / 0.02);
+}
+
+@utility container-design {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1440px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff;
+  color: var(--color-body);
+  font-family: var(--font-poppins);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-coral);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dropdown-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.5s ease-out both;
+}
+
+.animate-dropdown {
+  animation: dropdown-in 0.16s ease-out both;
+}

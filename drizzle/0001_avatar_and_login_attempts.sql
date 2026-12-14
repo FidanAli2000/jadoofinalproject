@@ -1,0 +1,7 @@
+CREATE TABLE `login_attempts` (
+	`key` text PRIMARY KEY NOT NULL,
+	`count` integer DEFAULT 0 NOT NULL,
+	`reset_at` integer NOT NULL
+);
+--> statement-breakpoint
+ALTER TABLE `users` ADD `avatar` text;
